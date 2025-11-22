@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+
+<style>
+    form {
+        font-family: Gotham, "Helvetica Neue", Helvetica, Arial, Helvetica, sans-serif;
+    }
+
+    fieldset {
+        margin-top: 10px;
+        border: 2px solid rgba(31, 50, 112, 0.3);
+        padding-left: 10px;
+        border-radius: 20px;
+    }
+
+    legend {
+        font-weight: bolder;
+        padding: 5px;
+        color: darkblue;
+        font-size: small;
+    }
+
+    p 
+    {
+        line-height: 40px;
+        margin: 0;
+        padding: 2px;
+    }
+
+    label [for="nome"],
+    label [for="email"],
+    label [for="wpp"] {
+        width: 10%;
+        display: block;
+        float: left;
+        text-align: right;
+        margin-right: 5px;
+        padding: 2px;
+    }
+
+    input[name="nome"],
+    input[name="email"],
+    input[name="wpp"] {
+        border: none;
+        width: 85%;
+        padding: 8px;
+        border-bottom: 2px solid rgba(31, 50, 112, 0.3);
+        background-color: rgba(31, 50, 112, 0.3);
+    }
+
+</style>
+</head>
+<body>
+    <main>
+        <nav></nav>
+        <header></header>
+        <hr />
+        <section>
+            <article>
+                <h2>Fala "bicho"</h2>
+                <form action= "" method="post">
+                    <fieldset>
+                        <legend>Dados pessoais</legend>
+                        <p>
+                            <label for="nome">Nome:</label>
+                            <input 
+                                type="text" 
+                                name="nome" 
+                                id="nome" 
+                                placeholder="Digite seu nome aqui"
+                                autofocus
+                                required
+                            />
+                        </p>
+                        <p>
+                            <label for="email">Email:</label>
+                            <input 
+                                type="text" 
+                                name="email" 
+                                id="email" 
+                                placeholder="Digite seu Email aqui"
+                                required
+                            />
+                        </p>
+                        <p>
+                            <label for="wpp">WhatsApp:</label>
+                            <input 
+                                type="text" 
+                                name="wpp" 
+                                id="wpp"
+                                placeholder="Digite seu WhatsApp aqui"
+                                required
+                            />
+                        </p>
+                        <p>
+                            Autoriza o contato via WhatsApp?
+                            <br />
+                            <input
+                                type="radio"
+                                name="autorizawpp"
+                                id="autorizawppS"
+                                checked
+                            />
+                            <label for="autorizawpp">Sim</label>
+                            <input type="radio" name="autorizawpp" id="autorizappN" />
+                            <label for="autorizawpp">Não</label>
+                        </p>
+                    </fieldset> <!-- FIm do fielset Dados pessoais-->
+                    <fieldset>
+                        <legend>Informações sobre</legend>
+                        <p>
+                            <input
+                                type="checkbox"
+                                name="infos"
+                                id="info1"
+                                value="infoadota"
+                                checked
+                            />
+                            Adoção de pets
+                            <br />
+                            <input
+                                type="checkbox"
+                                name="infos"
+                                id="info2"
+                                value="infodicas"
+                            />
+                            Dicas e Cuidados
+                            <br />
+                            <input 
+                                type="checkbox"
+                                name="infos"
+                                id="info3"
+                                value="infoparceiro"
+                            />
+                            Ongs e Parceiros Pets
+                            <br />
+                            <input
+                                type="checkbox"
+                                name="infos"
+                                id="info4"
+                                value="infodefende"
+                            />
+                            Defesa dos animais
+                            <br />
+
+                        </p>
+                    </fieldset>
+                    <!-- Fim do fieldset Informações sobre-->
+                    <fieldset>
+                        <legend>Sugestões e comentários</legend>
+                        <p>
+                            <label for="tipo">Tipo:</label>
+                            <select name="tipo" id="tipo">
+                                <option value="sug">Sugestão</option>
+                                <option value="elo">Elogios</option>
+                                <option value="rec">Reclamção</option>
+                                <option value="int">Interesses</option>
+                                <option value="out">Outros</option>
+                            </select>
+                        </p>
+                        <p>
+                            <label for="comentarios">Sugestões:</label>
+                            <br />
+                            <textarea
+                                name="comentarios"
+                                id="comentarios"
+                                cols="60"
+                                rows="6"
+                                placeholder="Digite aqui suas sugestões, elogios e outros comentários."
+                            ></textarea>
+                        </p>
+        
+                    </fieldset>
+                    <!-- Fim do fieldset Sugestões e comentários-->
+                    <p style="text-align: center">
+                        <input type="submit" value="Enviar" name="enviar" id="enviar" />
+                        <input type="reset" value="Limpar" name="reset" id="reset" />
+                    </p>
+                </form>
+            </article>
+        </section>
+        <hr />
+        <footer>
+            <h6>Desenvolvido por Bicho Amigo&reg; &#129409;</h6>
+        </footer>
+    </main>
+</body>
+</html>
